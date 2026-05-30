@@ -1,0 +1,12 @@
+email_provider: smtp
+
+smtp:
+  host: smtp.gmail.com
+  port: 587
+  username: example@gmail.com
+  password: your_app_password
+  from_email: example@gmail.com
+
+resend:
+  api_key: re_xxxxxxxxx
+  from_email: onboarding@resend.dev

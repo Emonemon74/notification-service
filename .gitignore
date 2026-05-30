@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Local config
+config.yaml
+
+# Environment variables
+*.env
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Testing and coverage
+.coverage
+.pytest_cache/
+
+# Type checking
+.mypy_cache/
+
+# Misc
+*.sqlite3
