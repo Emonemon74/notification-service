@@ -7,7 +7,7 @@ class SendEmailRequest(BaseModel):
     body: str
     content_type: str = "text"
     
-
+    
 
 class TemplateEmailRequest(BaseModel):
     to_email: str

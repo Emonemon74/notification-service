@@ -15,13 +15,13 @@ def get_email_provider():
 
     config = load_config()
 
-    if config.email_provider == "smtp":
+    if config.default_email_provider == "smtp":
 
         return SMTPProvider(
             config.smtp
         )
 
-    if config.email_provider == "resend":
+    if config.default_email_provider == "resend":
 
         return ResendProvider(
             config.resend

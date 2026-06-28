@@ -15,6 +15,6 @@ class ResendConfig(BaseModel):
 
 
 class AppConfig(BaseModel):
-    email_provider: str
+    default_email_provider: str
     smtp: SMTPConfig
     resend: ResendConfig
